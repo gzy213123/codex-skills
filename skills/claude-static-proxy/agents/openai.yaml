@@ -1,0 +1,4 @@
+interface:
+  display_name: "Claude Static Proxy"
+  short_description: "Fix Claude Code to a dedicated static-IP proxy path."
+  default_prompt: "Use $claude-static-proxy to set Claude Code to a dedicated static-IP proxy on macOS."
